@@ -6,7 +6,7 @@
 
 #### 🛠️ Technical Stack
 
-- **Core Languages:** C++, Java (Spring Boot, JavaFX), TypeScript (React)
+- **Core Languages:** Rust, C++, Java (Spring Boot, JavaFX), TypeScript (React)
   - **Familiar With:** C, Bash, Python, Prolog
 - **Infrastructure & Tools:** Docker, Docker Compose, CMake, awk, sed, Valgrind
 - **Databases:** PostgreSQL (PL/pgSQL), MariaDB
@@ -32,6 +32,7 @@
 
 #### 🎓 Education
 
+- **M.SC. Computer Science** in **Reliable Software Systems** | [University of Naples Federico II](https://informatica.dieti.unina.it/index.php/it/)
 - **B.S. Computer Science** | [University of Naples Federico II](https://informatica.dieti.unina.it/index.php/it/)
 
 
@@ -48,8 +49,9 @@
 #### 🌐 Community & Research
 
 - **Publication:** Work on AstroMusic acknowledged in [*The Voice of the Universe: From- to Alternating School and Work*](https://www.researchgate.net/publication/322478644_The_Voice_of_the_Universe_From-_to_Alternating_School_and_Work)
-- **Open Source:** Translated [Jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy/commit/9a011e14d66195d8b2fb9ec62f3e60a3e56cd032) to Italian
 - **Conferences Attended:** FOSDEM ('26), CSL ('24), DevFest Naples ('22), GitHub Universe ('22)
+
+- **Open Source:** Translated [Jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy/commit/9a011e14d66195d8b2fb9ec62f3e60a3e56cd032) to Italian
 
 ---
 
