@@ -31,7 +31,7 @@
 
 #### 🚀 Featured Projects
 
-- 🦀 **Hypatia** *(Rust, Haskell - add repo link)*: Two-stage compiler frontend and `bumpalo` arena-allocated AST in Rust (zero-copy `Span32` lexer, error-recovering `chumsky` parser, `ByteTrie` phrase segmentation with `Unica` ambiguity detection) alongside **Aristarchus**, a formal semantic validator and proof-checking engine (`FixedBitSet`, `SmallVec`, `LinguaIssues` diagnostics) re-engineered from Haskell (`hypatia-hs`)
+- 🦀 **Hypatia** *(Rust, Haskell - https://hypatiafsa.github.io/)*: Rewrote “Aristarchus", a formal semantic validator and unified proof-checking engine, in Rust from Haskell, achieving ~3x performances across the board
 - 🏢 **[DietiEstates25](https://github.com/CsaProtocol/DietiEstates25)** *(Java, Spring Boot, PostgreSQL/PL/pgSQL, React, Docker)*: Full-stack real estate platform deployed on DigitalOcean Cloud featuring 57 JWT-authenticated endpoints (JUnit 5, Mockito), PL/pgSQL queries reducing booking conflict execution time by 85%, and 45+ React components cutting search clicks by 30%
 - ⚡ **[AlgorithmPractice](https://github.com/CsaProtocol/AlgorithmPractice)** *(C++20)*: Modern C++20 implementations of fundamental data structures and algorithms
 - 🌌 **[AstroMusic](https://github.com/CsaProtocol/AstroMusic)**: Award-winning scientific application for the "A Scuola di Astroparticelle" project
