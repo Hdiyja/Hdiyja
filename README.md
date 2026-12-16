@@ -10,7 +10,7 @@
 
 - **Daily Experience:** Rust, C++, TypeScript
   - **Familiar With:** Java, SQL (PL/pgSQL), Python (pandas), Bash, Haskell, C, OpenMP, MPI, Prolog
-- **Backend & Web:** Axum, Hono, Spring Boot, Node.js, React, Next.js, Astro, Prisma
+- **Backend & Web:** Axum, Hono, Spring Boot, Node.js, React, Next.js, Astro, Prisma ORM
 - **Databases & Caching:** PostgreSQL, SQLite, Redis, MariaDB
 - **Cloud, Infrastructure & Tooling:** Docker, Docker Compose, Coolify, DigitalOcean Cloud, Git, Valgrind, Playwright, JUnit 5, Mockito, CMake, UML, LaTeX
 - **Focus Areas:** Reliable Software Systems, Compilers & Formal Verification, Backend & Distributed Systems, Algorithms & Data Structures
